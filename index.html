@@ -134,19 +134,21 @@ body{margin:0}
 
 /* ===== SP（640px以下）：案Aは縮小せず縦組みで表示 ===== */
 .sp{display:none}
+.nw{display:inline-block}
 @media (max-width:640px){
   #view-a .lp{display:none}
   #view-a .stage{width:auto;transform:none!important}
   #view-a{height:auto!important;overflow:visible}
   .sp{display:block;color:var(--ink);font-family:var(--sans)}
+  .sp,#view-a .more,.contact{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
   .sp-head{height:52px;display:flex;align-items:center;padding:0 16px;background:#fff}
   .sp-head img{height:30px;width:auto}
   .sp-hero{position:relative;background:var(--navyA);color:#fff;padding-bottom:28px;overflow:hidden}
-  .sp-hero .ph{display:grid;grid-template-columns:1fr 1fr;height:300px}
+  .sp-hero .ph{display:grid;grid-template-columns:repeat(4,1fr);aspect-ratio:375/165}
   .sp-hero .ph img{width:100%;height:100%;object-fit:cover;display:block;animation:mzoom 9s ease-out both}
   .sp-hero .ph div{overflow:hidden}
-  .sp-hero .shade{position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(rgba(0,31,66,0) 35%,rgba(0,31,66,.75) 75%,var(--navyA))}
-  .sp-hero h1{position:relative;margin:-110px 20px 0;font:700 32px/1.35 var(--serif);letter-spacing:.02em;text-shadow:0 1px 2px rgba(0,15,40,.9),0 0 14px rgba(0,15,40,.6)}
+  .sp-hero .shade{position:absolute;left:0;right:0;top:0;aspect-ratio:375/165;background:linear-gradient(rgba(0,31,66,0) 62%,rgba(0,31,66,.7) 86%,var(--navyA))}
+  .sp-hero h1{position:relative;margin:-14px 20px 0;font:700 clamp(28px,8.5vw,36px)/1.38 var(--serif);letter-spacing:.02em;text-shadow:0 1px 2px rgba(0,15,40,.9),0 0 14px rgba(0,15,40,.6)}
   .sp-hero .lead{position:relative;margin:14px 20px 0;font-size:14px;font-weight:700;line-height:1.7;letter-spacing:.04em}
   .sp-hero .badges{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:18px 12px 0}
   .sp-hero .badges img{width:100%;height:auto;display:block}
@@ -154,14 +156,14 @@ body{margin:0}
   .sp-str>img{width:100%;height:200px;object-fit:cover;display:block}
   .sp-str .in{padding:28px 20px 8px}
   .sp .eb2{font:500 12px var(--serif);letter-spacing:.18em;color:#5A6B8C;margin:0}
-  .sp-str h2{font:700 24px/1.5 var(--serif);margin:6px 0 12px}
+  .sp-str h2{font:700 clamp(21px,6.2vw,25px)/1.5 var(--serif);margin:6px 0 12px}
   .sp-str .in>p{font-size:14px;line-height:1.85;color:#333D55;margin:0}
   .sp-cards{display:grid;gap:16px;padding:20px 16px 36px}
   .sp-card{background:#fff;border-radius:6px;box-shadow:0 2px 10px rgba(20,48,107,.1);overflow:hidden}
   .sp-card .pic{position:relative}
   .sp-card .pic img{width:100%;height:170px;object-fit:cover;display:block}
   .sp-card .pic span{position:absolute;left:0;bottom:0;width:56px;height:44px;background:#fff;display:flex;align-items:center;justify-content:center;font:700 24px var(--serif);color:var(--ink)}
-  .sp-card h3{font-size:17px;line-height:1.55;margin:14px 16px 8px}
+  .sp-card h3{font-size:clamp(15px,4.6vw,17px);line-height:1.55;margin:14px 16px 8px}
   .sp-card p{font-size:14px;line-height:1.8;color:var(--body);margin:0 16px 18px}
   .sp-ach{position:relative;padding:36px 16px 32px;color:#fff;text-align:center;background:linear-gradient(#0B2A5C,#071D44)}
   .sp-ach::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(11,42,92,.55),rgba(11,42,92,.92))}
@@ -182,6 +184,9 @@ body{margin:0}
   #view-a .more section{padding:44px 16px}
   #view-a .more h2{font-size:23px;margin-bottom:24px}
   .nw{display:inline-block}
+  #view-a .prob .a span{display:block}
+  #view-a .prob .a span,.sp-ach small,#view-a .others p,.sp-hero .lead{text-wrap:balance}
+  #view-a .more h2{font-size:clamp(20px,6vw,23px)}
   #view-a .g3{grid-template-columns:1fr;gap:16px}
   #view-a .g4{grid-template-columns:1fr 1fr;gap:10px}
   #view-a .prob .q{font-size:15px;min-height:0}
@@ -291,30 +296,30 @@ body{margin:0}
 </div><div class="sp" aria-label="スマートフォン表示">
   <div class="sp-head"><img src="images/40702258a3.png" alt="RB Rise"></div>
   <div class="sp-hero">
-    <div class="ph"><div><img src="images/b783e13ce5.jpg" alt="外食"></div><div><img src="images/907895fa1d.jpg" alt="宿泊"></div></div>
+    <div class="ph"><div><img src="images/b783e13ce5.jpg" alt="外食"></div><div><img src="images/907895fa1d.jpg" alt="宿泊"></div><div><img src="images/f554cfc7f8.jpg" alt="建設・製造"></div><div><img src="images/3836456cd4.jpg" alt="農業（畜産）"></div></div>
     <div class="shade"></div>
     <h1>特定技能の<br>一気通貫支援で<br>現場の負担を解決</h1>
-    <p class="lead">採用手続きから在留資格対応・生活支援・<br>定着フォローまで完全サポート</p>
+    <p class="lead">採用手続きから<wbr>在留資格対応・<wbr>生活支援・<br>定着フォローまで<wbr>完全サポート</p>
     <div class="badges"><img src="images/49b4b6a8b4.jpg" alt="グループ売上1,000億円以上"><img src="images/dff8d10e20.jpg" alt="お取引先6,000社以上"><img src="images/c3cc8eae98.jpg" alt="紹介実績1,000名以上"></div>
     <a class="sp-btn" href="#contact">無料相談・資料請求はこちら　›</a>
   </div>
   <div class="sp-str">
     <img src="images/f32b7f758c.jpg" alt="日本語学校の生徒と講師の集合写真">
-    <div class="in"><p class="eb2">OUR STRENGTH</p><h2>現地で日本語学校を運営する<br>独自の育成力</h2>
-    <p>紹介して終わりではない、現地人材に合わせた教育訓練と定着支援のノウハウにより「現場で使える」戦力の育成をしています。</p></div>
+    <div class="in"><p class="eb2">OUR STRENGTH</p><h2>現地で<wbr>日本語学校を<wbr>運営する<br>独自の<wbr>育成力</h2>
+    <p>紹介して<wbr>終わりではない、<wbr>現地人材に<wbr>合わせた<wbr>教育訓練と<wbr>定着支援の<wbr>ノウハウにより<wbr>「現場で<wbr>使える」<wbr>戦力の<wbr>育成を<wbr>しています。</p></div>
     <div class="sp-cards">
-      <div class="sp-card"><div class="pic"><img src="images/941c451c93.jpg" alt="日本人駐在員による指導"><span>01</span></div><h3>日本人駐在員による<br>直接指導ときめ細かな専門教育</h3><p>実務で通用する日本語力に加え、業界ごとの専門用語や現場ルールまで、実務に直結した教育を現地で実施。来日前から即戦力となる人材を育成します。</p></div>
-      <div class="sp-card"><div class="pic"><img src="images/5bef366079.jpg" alt="職場文化の教育"><span>02</span></div><h3>語学力にとどまらない<br>「日本の職場文化・価値観」の教育</h3><p>報告・連絡・相談、チームワーク、時間厳守など、日本の職場で長く働くために必要な行動基準や価値観を体系的に教育し、円滑な職場適応を支援します。</p></div>
-      <div class="sp-card"><div class="pic"><img src="images/b41e7f699a.jpg" alt="コミュニケーション教育"><span>03</span></div><h3>現場で伝えたいことが正確に伝わる<br>「橋渡しコミュニケーション」</h3><p>業界ごとの実務内容や安全指示、作業手順などを正確に理解・習得できるコミュニケーション力を育成。現場でのミスやトラブルを減らし、安定した就労につなげます。</p></div>
+      <div class="sp-card"><div class="pic"><img src="images/941c451c93.jpg" alt="日本人駐在員による指導"><span>01</span></div><h3>日本人駐在員による<br>直接指導と<wbr>きめ細かな<wbr>専門教育</h3><p>実務で<wbr>通用する<wbr>日本語力に<wbr>加え、<wbr>業界ごとの<wbr>専門用語や<wbr>現場ルールまで、<wbr>実務に<wbr>直結した<wbr>教育を<wbr>現地で<wbr>実施。<wbr>来日前から<wbr>即戦力と<wbr>なる<wbr>人材を<wbr>育成します。</p></div>
+      <div class="sp-card"><div class="pic"><img src="images/5bef366079.jpg" alt="職場文化の教育"><span>02</span></div><h3>語学力に<wbr>とどまらない<br><span class="nw">「日本の職場文化・価値観」</span>の<wbr>教育</h3><p>報告・<wbr>連絡・<wbr>相談、<wbr>チームワーク、<wbr>時間厳守など、<wbr>日本の<wbr>職場で<wbr>長く<wbr>働くために<wbr>必要な<wbr>行動基準や<wbr>価値観を<wbr>体系的に<wbr>教育し、<wbr>円滑な<wbr>職場適応を<wbr>支援します。</p></div>
+      <div class="sp-card"><div class="pic"><img src="images/b41e7f699a.jpg" alt="コミュニケーション教育"><span>03</span></div><h3>現場で<wbr>伝えたいことが<wbr>正確に<wbr>伝わる<br>「橋渡し<wbr>コミュニケーション」</h3><p>業界ごとの<wbr>実務内容や<wbr>安全指示、<wbr>作業手順などを<wbr>正確に<wbr>理解・<wbr>習得できる<wbr>コミュニケーション力を<wbr>育成。<wbr>現場での<wbr>ミスや<wbr>トラブルを<wbr>減らし、<wbr>安定した<wbr>就労に<wbr>つなげます。</p></div>
     </div>
   </div>
   <div class="sp-ach">
     <p class="eb2">ACHIEVEMENTS</p><h2>信頼と確かな採用実績</h2>
-    <div class="bx"><b>特定技能の紹介実績</b><p class="serif" style="margin:4px 0">1,000<span>名以上</span></p><small>特定技能採用企業の約50%が初めての採用！<br>即戦力の海外人材の確保で<br>違いを実感いただいています。</small></div>
+    <div class="bx"><b>特定技能の紹介実績</b><p class="serif" style="margin:4px 0">1,000<span>名以上</span></p><small>特定技能採用企業の約50%が<wbr>初めての採用！<br>即戦力の<wbr>海外人材の<wbr>確保で<br>違いを<wbr>実感いただいています。</small></div>
     <div class="bx"><b>主な対応国籍</b><div class="flags">
       <div><img src="images/e334cb34eb.jpg" alt="">ミャンマー</div><div><img src="images/7ab905d151.jpg" alt="">ネパール</div><div><img src="images/d46e2fb990.jpg" alt="">ベトナム</div>
       <div><img src="images/1c037666df.jpg" alt="">インドネシア</div><div><img src="images/6b9007b3b8.jpg" alt="">中国</div><div><img src="images/0c0cb998de.jpg" alt="">フィリピン</div></div></div>
-    <p class="note">外食・宿泊・飲食料品製造業・工業製品製造業・介護・建設など、特定技能の幅広い分野・業界に対応。豊富な実績をもとに、企業さまのニーズに最適な人材をご提案いたします。</p>
+    <p class="note">外食・<wbr>宿泊・<wbr>飲食料品製造業・<wbr>工業製品製造業・<wbr>介護・<wbr>建設など、<wbr>特定技能の<wbr>幅広い<wbr>分野・<wbr>業界に<wbr>対応。<wbr>豊富な<wbr>実績を<wbr>もとに、<wbr>企業さまの<wbr>ニーズに<wbr>最適な<wbr>人材を<wbr>ご提案いたします。</p>
   </div>
 </div>
 <div class="more-slot"></div></div></div>
@@ -414,37 +419,37 @@ body{margin:0}
       <button type="submit">送信する　›</button>
     </form>
 </section>
-<div class="foot">〒107-0062 東京都港区南青山2-27-27 丸八青山ビル9階<br>© 2026 アールビー・ライズ All Rights Reserved.</div>
+<div class="foot">〒107-0062 東京都港区南青山2-27-27 <span class="nw">丸八青山ビル9階</span><br>© 2026 アールビー・ライズ All Rights Reserved.</div>
 
 <template id="more"><div class="more">
   <section class="alt">
     <p class="eb">PROBLEM</p>
     <h2>外国人採用の不安は、<span class="nw">アールビー・ライズが</span>解決します</h2>
     <div class="g3">
-      <div class="prob"><div class="q">どんな人が来るか不安…</div><div class="arrow"></div><div class="a"><b>受け入れの負担が減る</b><span>ミャンマーの自社運営校で日本人が直接指導。現地で困らない人材なので、指導・フォローの手間が減ります。</span></div></div>
-      <div class="prob"><div class="q">日本語はできても、<br>日本に馴染めるか不安…</div><div class="arrow"></div><div class="a"><b>定着率が高まる</b><span>日本の職場文化まで学んだ、日本で長く働ける人材を育成します。</span></div></div>
-      <div class="prob"><div class="q">入社後の支援や定着が不安…</div><div class="arrow"></div><div class="a"><b>採用後の人材ロスが少ない</b><span>教育済みの人材なので離職率が下がり、採用コストの削減につながります。</span></div></div>
+      <div class="prob"><div class="q">どんな人が<wbr>来るか不安…</div><div class="arrow"></div><div class="a"><b>受け入れの<wbr>負担が減る</b><span>ミャンマーの<wbr>自社運営校で<wbr>日本人が<wbr>直接指導。<wbr>現地で<wbr>困らない<wbr>人材なので、<wbr>指導・<wbr>フォローの<wbr>手間が<wbr>減ります。</span></div></div>
+      <div class="prob"><div class="q">日本語はできても、<br>日本に馴染めるか不安…</div><div class="arrow"></div><div class="a"><b>定着率が高まる</b><span>日本の<wbr>職場文化まで<wbr>学んだ、<wbr>日本で<wbr>長く<wbr>働ける<wbr>人材を<wbr>育成します。</span></div></div>
+      <div class="prob"><div class="q">入社後の<wbr>支援や<wbr>定着が不安…</div><div class="arrow"></div><div class="a"><b>採用後の<wbr>人材ロスが<wbr>少ない</b><span>教育済みの<wbr>人材なので<wbr>離職率が<wbr>下がり、<wbr>採用コストの<wbr>削減に<wbr>つながります。</span></div></div>
     </div>
   </section>
   <section>
     <p class="eb">SUPPORT</p>
-    <h2>採用前から入社後まで、一気通貫でサポート</h2>
+    <h2>採用前から<wbr>入社後まで、<wbr>一気通貫で<wbr>サポート</h2>
     <div class="g3">
-      <div class="sup"><img data-slot="m_support01" src="images/c65088bd8f.jpg" alt="一気通貫支援"><div><b>一気通貫支援</b><p>採用支援から在留資格対応、義務的支援10項目、入社後の定着支援まで。工程ごとに依頼し直す手間がありません。</p></div></div>
-      <div class="sup"><img data-slot="m_support02" src="images/e67506685f.jpg" alt="就業者の定着支援"><div><b>就業者の定着支援</b><p>社宅の手配、SIMカードの即日提供、日本語eラーニングで、仕事と生活の両面を支えます。</p></div></div>
-      <div class="sup"><img data-slot="m_support03" src="images/d2769cd625.jpg" alt="入社後のフォロー"><div><b>入社後のフォロー</b><p>定期面談と状況確認で課題を早めに把握し、企業と就業者の双方をサポートします。</p></div></div>
+      <div class="sup"><img data-slot="m_support01" src="images/c65088bd8f.jpg" alt="一気通貫支援"><div><b>一気通貫支援</b><p>採用支援から<wbr>在留資格対応、<wbr>義務的支援<wbr>10項目、<wbr>入社後の<wbr>定着支援まで。<wbr>工程ごとに<wbr>依頼し直す<wbr>手間が<wbr>ありません。</p></div></div>
+      <div class="sup"><img data-slot="m_support02" src="images/e67506685f.jpg" alt="就業者の定着支援"><div><b>就業者の定着支援</b><p>社宅の<wbr>手配、<wbr>SIMカードの<wbr>即日提供、<wbr>日本語eラーニングで、<wbr>仕事と<wbr>生活の<wbr>両面を<wbr>支えます。</p></div></div>
+      <div class="sup"><img data-slot="m_support03" src="images/d2769cd625.jpg" alt="入社後のフォロー"><div><b>入社後のフォロー</b><p>定期面談と<wbr>状況確認で<wbr>課題を<wbr>早めに<wbr>把握し、<wbr>企業と<wbr>就業者の<wbr>双方を<wbr>サポートします。</p></div></div>
     </div>
   </section>
   <section class="alt">
     <p class="eb">TARGET</p>
-    <h2>対応業界</h2><p style="text-align:center;margin:-8px 0 20px;font-size:14px">特定技能制度の全16業種に対応しています</p>
+    <h2>対応業界</h2><p style="text-align:center;margin:-8px 0 20px;font-size:14px">特定技能制度の<wbr>全16業種に<wbr>対応しています</p>
     <div class="g4">
       <div class="tg"><img data-slot="m_bldg" src="images/04c77b84f6.jpg" alt=""><span>ビルクリーニング</span></div>
       <div class="tg"><img data-slot="m_target01" src="images/70250e61b4.jpg" alt=""><span>宿泊</span></div>
       <div class="tg"><img data-slot="m_target03" src="images/1abda1b845.jpg" alt=""><span>介護</span></div>
       <div class="tg"><img data-slot="m_target04" src="images/516e04f55e.jpg" alt=""><span>飲食料品製造業</span></div>
     </div>
-    <div class="others"><b>その他の対応業種（12業種）</b><p>外食業／工業製品製造業／建設／造船・舶用工業／自動車整備／航空／農業／漁業／自動車運送業／鉄道／林業／木材産業</p></div>
+    <div class="others"><b>その他の対応業種（12業種）</b><p><span class="nw">外食業／</span><span class="nw">工業製品製造業／</span><span class="nw">建設／</span><span class="nw">造船・舶用工業／</span><span class="nw">自動車整備／</span><span class="nw">航空／</span><span class="nw">農業／</span><span class="nw">漁業／</span><span class="nw">自動車運送業／</span><span class="nw">鉄道／</span><span class="nw">林業／</span><span class="nw">木材産業</span></p></div>
   </section>
   <section>
     <p class="eb">FLOW</p>
@@ -462,11 +467,11 @@ body{margin:0}
     <p class="eb">Q&amp;A</p>
     <h2>よくある質問</h2>
     <div class="faq">
-      <details open><summary>日本語のレベルはどの程度ですか？</summary><p>特定技能1号では業務に必要な日本語力が求められ、最低でも日本語能力試験N4レベルで入国します。</p></details>
-      <details><summary>住居や生活サポートは企業側で必要ですか？</summary><p>住居の確保や生活上の支援は受け入れ企業の義務です。当社がお部屋探しから生活サポートまで代わりに対応します。</p></details>
-      <details><summary>どのくらいの期間、日本で働けますか？</summary><p>特定技能1号は最長5年です。2号はさらに長く滞在でき、家族の帯同も認められています。</p></details>
-      <details><summary>受け入れの手続きがわかりません。</summary><p>専門の担当者が順を追ってサポートしますので、安心してお任せください。</p></details>
-      <details><summary>求人公開からどのくらいで入社できますか？</summary><p>最短3か月です。海外から直接招へいする場合は6か月程度です。</p></details>
+      <details open><summary>日本語の<wbr>レベルは<wbr>どの程度ですか？</summary><p>特定技能1号では<wbr>業務に<wbr>必要な<wbr>日本語力が<wbr>求められ、<wbr>最低でも<wbr>日本語能力試験<wbr>N4レベルで<wbr>入国します。</p></details>
+      <details><summary>住居や<wbr>生活サポートは<wbr>企業側で<wbr>必要ですか？</summary><p>住居の<wbr>確保や<wbr>生活上の<wbr>支援は<wbr>受け入れ企業の<wbr>義務です。<wbr>当社が<wbr>お部屋探しから<wbr>生活サポートまで<wbr>代わりに<wbr>対応します。</p></details>
+      <details><summary>どのくらいの<wbr>期間、<wbr>日本で<wbr>働けますか？</summary><p>特定技能1号は<wbr>最長5年です。<wbr>2号は<wbr>さらに<wbr>長く<wbr>滞在でき、<wbr>家族の<wbr>帯同も<wbr>認められています。</p></details>
+      <details><summary>受け入れの<wbr>手続きが<wbr>わかりません。</summary><p>専門の<wbr>担当者が<wbr>順を<wbr>追って<wbr>サポートしますので、<wbr>安心して<wbr>お任せください。</p></details>
+      <details><summary>求人公開から<wbr>どのくらいで<wbr>入社できますか？</summary><p>最短3か月です。<wbr>海外から<wbr>直接<wbr>招へいする<wbr>場合は<wbr>6か月程度です。</p></details>
     </div>
   </section>
   <section class="navy cta">
