@@ -155,7 +155,7 @@ body{margin:0}
   <img data-slot="a_h2" src="images/907895fa1d.jpg" alt="宿泊" style="left:262px;top:62px;width:268px;height:440px">
   <img data-slot="a_h3" src="images/f554cfc7f8.jpg" alt="建設・製造" style="left:530px;top:62px;width:240px;height:440px">
   <img data-slot="a_h4" src="images/3836456cd4.jpg" alt="農業（畜産）" style="left:770px;top:62px;width:254px;height:478px">
-  <div class="band" data-layer="透過" style="top:62px;height:710px;background:linear-gradient(rgba(0,31,66,0) 0,rgba(0,31,66,.1) 24%,rgba(0,31,66,.55) 40%,rgba(0,31,66,.88) 56%,var(--navyA) 68%)"></div>
+  <div class="band" data-layer="透過" style="top:62px;height:710px;background:linear-gradient(rgba(0,31,66,0) 0,rgba(0,31,66,.05) 28%,rgba(0,31,66,.45) 44%,rgba(0,31,66,.78) 58%,var(--navyA) 70%)"></div>
   <h1 class="t serif" style="left:78px;top:290px;font-size:58px;line-height:66px;color:#fff;letter-spacing:.02em;text-shadow:0 1px 2px rgba(0,15,40,.9),0 0 18px rgba(0,15,40,.55)">特定技能の
 一気通貫支援で
 現場の負担を解決</h1>
@@ -455,9 +455,6 @@ body{margin:0}
     var w=document.createElement('div');w.className='mz';
     ['left','top','width','height'].forEach(function(k){w.style[k]=img.style[k];});
     img.parentNode.insertBefore(w,img);w.appendChild(img);
-    var h=w.parentNode.querySelector('h1');if(h&&/^a_/.test(img.dataset.slot)){var cut=parseFloat(h.style.top)-parseFloat(w.style.top)-6;
-      if(cut>0&&cut<parseFloat(w.style.height)){img.style.setProperty('height',w.style.height,'important');w.style.height=cut+'px';
-      w.style.webkitMaskImage=w.style.maskImage='linear-gradient(#000 55%,transparent)';}}
   });
   if(reduce||!('IntersectionObserver' in window))return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
